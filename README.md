@@ -27,7 +27,8 @@
 - Her karakter kartında: **name**, **image**, **house** gösterilir.
 - Görsel yoksa **Avatar** olarak karakter adının **ilk harfi** gösterilir.
 
-/liste.png
+![liste Ekranı](/liste.png)
+
 
 
 ### 2. Detay
