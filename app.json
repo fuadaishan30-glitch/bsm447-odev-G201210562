@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "G201210562 Slytherin",
+    "slug": "g201210562-slytherin",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/images/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#061F17"
+    },
+    "android": {
+      "package": "com.g201210562.slytherin",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/icon.png",
+        "backgroundColor": "#0B3D2E"
+      }
+    },
+    "ios": { "supportsTablet": false }
+  }
+}
