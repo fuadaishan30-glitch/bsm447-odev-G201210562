@@ -27,7 +27,8 @@
 - Her karakter kartında: **name**, **image**, **house** gösterilir.
 - Görsel yoksa **Avatar** olarak karakter adının **ilk harfi** gösterilir.
 
-/liste.png
+![liste Ekranı](/liste.png)
+
 
 
 ### 2. Detay
@@ -40,14 +41,15 @@
   - **wand** — Asa (`wood, core, length inç` **tek satırda**)
 - `Kaydet` / `Kaydedilenlerden çıkar` düğmesi burada bulunur.
 - Boş / `null` alanlar **gösterilmez**.
-/detay.png
 
+![detay Ekranı](/detay.png)
 ### 3. Kaydedilenler
 - `AsyncStorage` ile kalıcı olarak saklanır.
 - Uygulama kapatılıp açıldığında kayıtlar korunur.
 - Kayıt, detay ekranından çıkarılabilir.
 - **Sekme rozeti** (`Ek kural 10`) `Kaydedilenler` sekmesinde kayıt sayısını gösterir; ekleme/çıkarmada anında güncellenir.
-/kaydedilenler.png
+
+![kaydedilenler Ekranı](/kaydedilenler.png)
 
 
 ### 🧭 Navigasyon
