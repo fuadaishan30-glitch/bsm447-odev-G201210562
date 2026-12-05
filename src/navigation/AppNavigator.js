@@ -8,7 +8,7 @@ import ListScreen from "../screens/ListScreen";
 import SavedScreen from "../screens/SavedScreen";
 import DetailScreen from "../screens/DetailScreen";
 import { useSaved } from "../context/SavedContext";
-
+ 
 const Stack = createNativeStackNavigator();
 const Tab = createBottomTabNavigator();
 

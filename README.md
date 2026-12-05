@@ -2,7 +2,7 @@
 
 > React Native + Expo ile geliştirilmiş, Harry Potter evreninden **Slytherin** karakterlerini listeleyen, detaylarını gösteren ve kalıcı olarak kaydeden mobil uygulama.
 
----
+--- 
 
 ## 📌 Öğrenci Bilgileri
 
