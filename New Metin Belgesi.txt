@@ -1,0 +1,13 @@
+# 1. خذ نسخة احتياطية من تاريخك المحلي
+git log --oneline > commits_backup.txt
+
+# 2. اربط الـ remote وسحب بالقوة مع الاحتفاظ بمحتواك
+git fetch origin
+git reset --soft origin/main
+
+# 3. الآن كل ملفاتك جاهزة للـ commit فوق تاريخ GitHub
+git add .
+git commit -m "tum proje dosyalari eklendi"
+
+# 4. ارفع
+git push origin main

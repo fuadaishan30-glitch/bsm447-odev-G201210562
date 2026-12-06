@@ -14,7 +14,7 @@ export function SavedProvider({ children }) {
       setReady(true);
     })();
   }, []);
-
+  
   useEffect(() => {
     if (ready) persistSaved(saved);
   }, [saved, ready]);
