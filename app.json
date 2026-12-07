@@ -17,7 +17,7 @@
         "foregroundImage": "./assets/images/icon.png",
         "backgroundColor": "#0B3D2E"
       } 
-    },
+    },   
     "ios": { "supportsTablet": false }
   }
 }

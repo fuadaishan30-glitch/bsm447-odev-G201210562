@@ -12,7 +12,7 @@ export default function SavedScreen({ navigation }) {
         <Text style={styles.empty}>Henüz kaydedilen karakter yok.</Text>
       </View>
     );
-  }
+  }   
 
   return (
     <View style={styles.container}>
