@@ -6,4 +6,4 @@ export async function getCharacters() {
     throw new Error("Veriler alınamadı");
   }
   return await response.json();
-}
+}  
